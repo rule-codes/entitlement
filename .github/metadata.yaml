@@ -1,0 +1,10 @@
+description: "Generic grant and deny entitlement decisions with expiry and override precedence for Swift."
+topics:
+  - foundations
+  - entitlement
+  - capability
+  - policy
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: compositions
